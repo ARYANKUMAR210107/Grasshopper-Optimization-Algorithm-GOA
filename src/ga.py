@@ -7,8 +7,9 @@ import numpy as np
 
 FitnessFunc = Callable[[np.ndarray], float]
 
-random.seed(42)
-np.random.seed(42)
+# Remove fixed seed for different results each run
+# random.seed(42)
+# np.random.seed(42)
 
 
 def _init_population(pop_size: int, dim: int, bounds: tuple[float, float], rng: np.random.Generator):

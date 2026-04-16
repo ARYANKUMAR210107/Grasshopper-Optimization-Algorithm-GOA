@@ -49,6 +49,18 @@ The system integrates real-world datasets and a simulation-based traffic model t
 
 ---
 
+## Workflow Diagrams
+
+### GOA Optimization Flowchart
+
+![GOA Optimization Flowchart](images/goa-flowchart.png)
+
+### End-to-End Traffic Optimization Pipeline
+
+![Traffic Flow Optimization Using GA and GOA](images/ga-goa-pipeline.png)
+
+---
+
 ## ⚙️ Simulation Highlights
 
 * Burst arrivals: 30% probability → heavy traffic spikes

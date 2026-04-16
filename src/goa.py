@@ -6,7 +6,8 @@ import numpy as np
 
 FitnessFunc = Callable[[np.ndarray], float]
 
-np.random.seed(42)
+# Remove fixed seed for different results each run
+# np.random.seed(42)
 
 
 def grasshopper_optimization(
